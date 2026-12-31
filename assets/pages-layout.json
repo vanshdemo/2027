@@ -1,0 +1,278 @@
+{
+  "designNotes": {
+    "landingPage": "Keep Landing Page ('Enter your name') clean with NO photos of her.",
+    "collageStyle": "Scrapbook / Polaroid Collage: Every proposal page (1-8) AND the Celebration screen displays 4 photos of her (1 centerpiece hero photo + 3 tilted mini polaroid/rounded photos pinned on the corners/edges around the card). All thumbnails in assets/photos/thumbs/ are already pre-cropped 540x540 square around her face.",
+    "stickers": {
+      "babyCry": "assets/stickers/baby-cry.png",
+      "babyKiss": "assets/stickers/baby-kiss.png",
+      "kissHearts": "assets/stickers/kiss-hearts.png"
+    }
+  },
+  "proposalPages": [
+    {
+      "page": 1,
+      "vibe": "Heartfelt main proposal \u2014 grateful for February story reply",
+      "hero": {
+        "src": "assets/photos/her-1.jpg",
+        "objectPosition": "50% 22%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-8.jpg",
+          "position": "top-left",
+          "rotationDeg": -8
+        },
+        {
+          "src": "assets/photos/thumbs/her-7.jpg",
+          "position": "top-right",
+          "rotationDeg": 7
+        },
+        {
+          "src": "assets/photos/thumbs/her-19.jpg",
+          "position": "bottom-right",
+          "rotationDeg": -6
+        }
+      ],
+      "yesText": "Yes \u2764\ufe0f",
+      "noText": "No"
+    },
+    {
+      "page": 2,
+      "vibe": "Cute pleading \u2014 Please",
+      "hero": {
+        "src": "assets/photos/her-2.jpg",
+        "objectPosition": "50% 42%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-16.jpg",
+          "position": "top-left",
+          "rotationDeg": -7
+        },
+        {
+          "src": "assets/photos/thumbs/her-18.jpg",
+          "position": "top-right",
+          "rotationDeg": 8
+        },
+        {
+          "src": "assets/photos/thumbs/her-20.jpg",
+          "position": "bottom-left",
+          "rotationDeg": -5
+        }
+      ],
+      "stickerOverlay": {
+        "src": "assets/stickers/baby-cry.png",
+        "position": "bottom-right",
+        "animation": "gentle-bounce"
+      },
+      "caption": "Please \ud83e\udd7a",
+      "yesText": "Yes \u2764\ufe0f",
+      "noText": "No"
+    },
+    {
+      "page": 3,
+      "vibe": "Please think twice",
+      "hero": {
+        "src": "assets/photos/her-3.jpg",
+        "objectPosition": "50% 58%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-10.jpg",
+          "position": "top-left",
+          "rotationDeg": -7
+        },
+        {
+          "src": "assets/photos/thumbs/her-9.jpg",
+          "position": "top-right",
+          "rotationDeg": 6
+        },
+        {
+          "src": "assets/photos/thumbs/her-13.jpg",
+          "position": "bottom-right",
+          "rotationDeg": -6
+        }
+      ],
+      "caption": "Please think twice \ud83e\udd7a\u2728",
+      "yesText": "Yes \u2764\ufe0f",
+      "noText": "No"
+    },
+    {
+      "page": 4,
+      "vibe": "Think thrice please \u2014 Punjabi joke button",
+      "hero": {
+        "src": "assets/photos/her-4.jpg",
+        "objectPosition": "50% 55%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-17.jpg",
+          "position": "top-left",
+          "rotationDeg": -8
+        },
+        {
+          "src": "assets/photos/thumbs/her-11.jpg",
+          "position": "top-right",
+          "rotationDeg": 7
+        },
+        {
+          "src": "assets/photos/thumbs/her-12.jpg",
+          "position": "bottom-left",
+          "rotationDeg": 5
+        }
+      ],
+      "caption": "Think thrice please \ud83d\ude4f\u2764\ufe0f",
+      "yesText": "Yes \u2764\ufe0f",
+      "noText": "No thanks! I want Punjabi"
+    },
+    {
+      "page": 5,
+      "vibe": "Playful persuasion 5",
+      "hero": {
+        "src": "assets/photos/her-5.jpg",
+        "objectPosition": "50% 55%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-17.jpg",
+          "position": "top-left",
+          "rotationDeg": -6
+        },
+        {
+          "src": "assets/photos/thumbs/her-14.jpg",
+          "position": "top-right",
+          "rotationDeg": 8
+        },
+        {
+          "src": "assets/photos/thumbs/her-15.jpg",
+          "position": "bottom-right",
+          "rotationDeg": -5
+        }
+      ],
+      "caption": "Are you 100% sure? Look how good 2027 would be with us \ud83d\udc40",
+      "yesText": "Okay, Yes \u2764\ufe0f",
+      "noText": "Still No",
+      "runawayClicks": 3
+    },
+    {
+      "page": 6,
+      "vibe": "Playful persuasion 6",
+      "hero": {
+        "src": "assets/photos/her-6.jpg",
+        "objectPosition": "50% 22%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-15.jpg",
+          "position": "top-left",
+          "rotationDeg": -7
+        },
+        {
+          "src": "assets/photos/thumbs/her-2.jpg",
+          "position": "top-right",
+          "rotationDeg": 6
+        },
+        {
+          "src": "assets/photos/thumbs/her-1.jpg",
+          "position": "bottom-left",
+          "rotationDeg": -4
+        }
+      ],
+      "caption": "Not even for unlimited late-night talks and good vibes all year? \ud83c\udf19",
+      "yesText": "Yes \u2764\ufe0f",
+      "noText": "Nope"
+    },
+    {
+      "page": 7,
+      "vibe": "Playful persuasion 7",
+      "hero": {
+        "src": "assets/photos/her-7.jpg",
+        "objectPosition": "56% 42%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-13.jpg",
+          "position": "top-left",
+          "rotationDeg": -8
+        },
+        {
+          "src": "assets/photos/thumbs/her-16.jpg",
+          "position": "top-right",
+          "rotationDeg": 7
+        },
+        {
+          "src": "assets/photos/thumbs/her-19.jpg",
+          "position": "bottom-right",
+          "rotationDeg": -6
+        }
+      ],
+      "caption": "My heart is literally on 1% battery right now\u2026 save it? \ud83d\udd0b\u2764\ufe0f",
+      "yesText": "Save it (Yes!)",
+      "noText": "Let it die \ud83d\ude2d",
+      "runawayClicks": 4
+    },
+    {
+      "page": 8,
+      "vibe": "Playful persuasion 8",
+      "hero": {
+        "src": "assets/photos/her-8.jpg",
+        "objectPosition": "52% 38%"
+      },
+      "corners": [
+        {
+          "src": "assets/photos/thumbs/her-3.jpg",
+          "position": "top-left",
+          "rotationDeg": -6
+        },
+        {
+          "src": "assets/photos/thumbs/her-4.jpg",
+          "position": "top-right",
+          "rotationDeg": 7
+        },
+        {
+          "src": "assets/photos/thumbs/her-20.jpg",
+          "position": "bottom-left",
+          "rotationDeg": -5
+        }
+      ],
+      "caption": "Okay, one last question\u2026 can I really not be your favorite notification in 2027? \ud83e\udd7a\u2728",
+      "yesText": "Fine, YES! \u2764\ufe0f",
+      "noText": "Still no \ud83d\ude48"
+    }
+  ],
+  "celebrationScreen": {
+    "hero": {
+      "src": "assets/photos/her-9.jpg",
+      "objectPosition": "52% 38%"
+    },
+    "corners": [
+      {
+        "src": "assets/photos/thumbs/her-1.jpg",
+        "position": "top-left",
+        "rotationDeg": -8
+      },
+      {
+        "src": "assets/photos/thumbs/her-8.jpg",
+        "position": "top-right",
+        "rotationDeg": 8
+      },
+      {
+        "src": "assets/photos/thumbs/her-10.jpg",
+        "position": "bottom-left",
+        "rotationDeg": -6
+      }
+    ],
+    "stickerOverlay": {
+      "src": "assets/stickers/baby-kiss.png",
+      "position": "bottom-right-center",
+      "animation": "happy-pop-bounce"
+    },
+    "floatingRainAssets": [
+      "assets/stickers/kiss-hearts.png",
+      "\ud83d\ude18",
+      "\ud83d\udc8b",
+      "\u2764\ufe0f",
+      "\ud83e\udd70"
+    ]
+  }
+}

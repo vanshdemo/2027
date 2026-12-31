@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1a0f1c">
+  <meta name="description" content="A lightweight, mobile-first interactive New Year 2027 proposal website.">
+  <title>A Little New Year 2027 Note</title>
+
+  <!-- Inline SVG favicon avoids browser /favicon.ico 404 console errors -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231a0f1c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='34'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- View Mounts (toggled by js/app.js via js/state.js) -->
+    <main class="app-main">
+      <section id="view-landing" class="view-mount" data-view="landing" aria-label="Welcome"></section>
+      <section id="view-proposal" class="view-mount" data-view="proposal" aria-label="Proposal" hidden></section>
+      <section id="view-celebration" class="view-mount" data-view="celebration" aria-label="Celebration" hidden></section>
+    </main>
+
+    <!-- Optional scaffold state bar (controlled by CONFIG.features.showScaffoldDebug) -->
+    <footer id="scaffold-bar" class="scaffold-bar" aria-label="Architecture status" hidden></footer>
+
+    <!-- Modal Shell (e.g., playful "No" sticker popup) -->
+    <div id="modal-root" class="modal-root" role="dialog" aria-modal="true" hidden></div>
+
+    <!-- Effects Overlay Layer (floating kiss/heart emojis, sticker bursts, confetti) -->
+    <div id="effects-layer" class="effects-layer" aria-hidden="true"></div>
+  </div>
+
+  <noscript>
+    <div class="noscript-banner">
+      Please enable JavaScript to open this New Year 2027 surprise.
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

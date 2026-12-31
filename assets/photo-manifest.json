@@ -1,0 +1,132 @@
+{
+  "note": "Every screen except the Landing Page (Enter Your Name) includes one of her photos.",
+  "stickers_expected_in_assets_stickers": [
+    "assets/stickers/baby-cry.png",
+    "assets/stickers/baby-kiss.png",
+    "assets/stickers/kiss-hearts.png"
+  ],
+  "pages": [
+    {
+      "file": "assets/photos/her-1.jpg",
+      "width": 608,
+      "height": 1080,
+      "description": "Page 1 - Main proposal (holding pink & white rose bouquet)"
+    },
+    {
+      "file": "assets/photos/her-2.jpg",
+      "width": 811,
+      "height": 1080,
+      "description": "Page 2 - Please (shown alongside crying baby sticker)"
+    },
+    {
+      "file": "assets/photos/her-3.jpg",
+      "width": 811,
+      "height": 1080,
+      "description": "Page 3 - Please think twice (red lehenga & festive lights)"
+    },
+    {
+      "file": "assets/photos/her-4.jpg",
+      "width": 705,
+      "height": 1080,
+      "description": "Page 4 - Think thrice / No thanks! I want Punjabi (pink dress under arch)"
+    },
+    {
+      "file": "assets/photos/her-5.jpg",
+      "width": 608,
+      "height": 1080,
+      "description": "Page 5 - Playful persuasion 5 (white puffer jacket & glasses)"
+    },
+    {
+      "file": "assets/photos/her-6.jpg",
+      "width": 907,
+      "height": 1080,
+      "description": "Page 6 - Playful persuasion 6 (tie-dye dress warm lighting)"
+    },
+    {
+      "file": "assets/photos/her-7.jpg",
+      "width": 1080,
+      "height": 608,
+      "description": "Page 7 - Playful persuasion 7 (warm smiling close-up)"
+    },
+    {
+      "file": "assets/photos/her-8.jpg",
+      "width": 1080,
+      "height": 608,
+      "description": "Page 8 - Playful persuasion 8 (sunlit embroidered outfit, upright)"
+    }
+  ],
+  "celebration": {
+    "file": "assets/photos/her-celebration.jpg",
+    "width": 1080,
+    "height": 608,
+    "description": "Celebration - Evening red dress portrait (upright)"
+  },
+  "extras": [
+    {
+      "file": "assets/photos/extras/her-9.jpg",
+      "width": 608,
+      "height": 1080,
+      "description": "Extra - Red traditional mirror selfie with mehndi"
+    },
+    {
+      "file": "assets/photos/extras/her-10.jpg",
+      "width": 811,
+      "height": 1080,
+      "description": "Extra - Yellow embroidered top warm light"
+    },
+    {
+      "file": "assets/photos/extras/her-11.jpg",
+      "width": 608,
+      "height": 1080,
+      "description": "Extra - Yellow outfit mirror selfie"
+    },
+    {
+      "file": "assets/photos/extras/her-12.jpg",
+      "width": 765,
+      "height": 1080,
+      "description": "Extra - Black top smiling portrait"
+    },
+    {
+      "file": "assets/photos/extras/her-13.jpg",
+      "width": 819,
+      "height": 1080,
+      "description": "Extra - Tie-dye dress full length"
+    },
+    {
+      "file": "assets/photos/extras/her-14.jpg",
+      "width": 731,
+      "height": 1080,
+      "description": "Extra - Tie-dye dress mirror selfie"
+    },
+    {
+      "file": "assets/photos/extras/her-15.jpg",
+      "width": 1080,
+      "height": 608,
+      "description": "Extra - Cute close-up selfie (upright)"
+    },
+    {
+      "file": "assets/photos/extras/her-16.jpg",
+      "width": 1080,
+      "height": 608,
+      "description": "Extra - Sunny sky glasses selfie (upright)"
+    },
+    {
+      "file": "assets/photos/extras/her-17.jpg",
+      "width": 813,
+      "height": 1080,
+      "description": "Extra - Bandhani dupatta selfie (cropped clean)"
+    },
+    {
+      "file": "assets/photos/extras/her-18.jpg",
+      "width": 580,
+      "height": 1080,
+      "description": "Extra - Heart filter striped outfit (cropped clean)"
+    },
+    {
+      "file": "assets/photos/extras/her-19.jpg",
+      "width": 554,
+      "height": 1080,
+      "description": "Extra - Sweetie selfie (cropped clean)"
+    }
+  ]
+}

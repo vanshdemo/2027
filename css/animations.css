@@ -1,0 +1,260 @@
+/* ==========================================================================
+   Animation Keyframes — Collage Pop-In, Stickers, Ambient & Kiss Shower
+   ========================================================================== */
+
+/* Card / view transitions */
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Hero photo gentle entrance */
+@keyframes heroPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Corner polaroid staggered pop-in landing on exact rotationDeg */
+@keyframes polaroidPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.65) translateY(18px) rotate(calc(var(--polaroid-rot, 0deg) * 1.6));
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06) translateY(-2px) rotate(var(--polaroid-rot, 0deg));
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0) rotate(var(--polaroid-rot, 0deg));
+  }
+}
+
+/* Subtle ongoing float for polaroids */
+@keyframes polaroidFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(var(--polaroid-rot, 0deg));
+  }
+  50% {
+    transform: translateY(-4px) rotate(calc(var(--polaroid-rot, 0deg) + 1.4deg));
+  }
+}
+
+/* Page 2 crying baby sticker — soft pleading bounce */
+@keyframes gentleBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  30% {
+    transform: translateY(-8px) rotate(-3deg) scale(1.04);
+  }
+  60% {
+    transform: translateY(-2px) rotate(2deg) scale(1.01);
+  }
+}
+
+/* Celebration kissing baby sticker — happy pop & bounce */
+@keyframes happyPopBounce {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) translateY(24px) rotate(-10deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.14) translateY(-6px) rotate(4deg);
+  }
+  75% {
+    transform: scale(0.96) translateY(2px) rotate(-2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes happyIdleBounce {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-7px) scale(1.05) rotate(2deg);
+  }
+}
+
+/* Playful popup shake */
+@keyframes popupShake {
+  0%, 100% { transform: translateX(0); }
+  18% { transform: translateX(-7px); }
+  36% { transform: translateX(7px); }
+  54% { transform: translateX(-4px); }
+  72% { transform: translateX(4px); }
+}
+
+/* Sticker / modal burst pop-in */
+@keyframes burstPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.72) translateY(12px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Subtle CTA pulse */
+@keyframes gentlePulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 10px 24px rgba(242, 109, 141, 0.36);
+  }
+  50% {
+    transform: scale(1.028);
+    box-shadow: 0 14px 30px rgba(242, 109, 141, 0.54);
+  }
+}
+
+/* Ambient golden New Year sparkle drift */
+@keyframes ambientTwinkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) translateY(0);
+  }
+  40%, 60% {
+    opacity: 0.85;
+    transform: scale(1.1) translateY(-12px);
+  }
+}
+
+/* Full-screen celebration rising rain (emojis + kiss-hearts.png) */
+@keyframes showerRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(var(--start-scale, 0.72)) rotate(var(--start-rot, 0deg));
+  }
+  10% {
+    opacity: var(--max-opacity, 0.96);
+  }
+  50% {
+    transform: translate3d(var(--drift-mid, 24px), -54dvh, 0) scale(var(--end-scale, 1.05)) rotate(var(--mid-rot, 18deg));
+  }
+  88% {
+    opacity: var(--max-opacity, 0.92);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift-end, -18px), -114dvh, 0) scale(var(--end-scale, 1.05)) rotate(var(--end-rot, 42deg));
+  }
+}
+
+/* Edge inward burst particles (left / right sides) */
+@keyframes showerSideSweep {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.55) rotate(var(--start-rot, -15deg));
+  }
+  14% {
+    opacity: 0.96;
+  }
+  82% {
+    opacity: 0.88;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--sweep-x, 120px), var(--sweep-y, -260px), 0) scale(1.08) rotate(var(--end-rot, 28deg));
+  }
+}
+
+/* Radial Yes-click burst */
+@keyframes radialBurst {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(0.4) rotate(0deg);
+  }
+  70% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--burst-x, 60px), var(--burst-y, -120px), 0) scale(1.25) rotate(var(--end-rot, 30deg));
+  }
+}
+
+/* Playful runaway button dodge wiggle/pop */
+@keyframes dodgePop {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  30% {
+    transform: scale(0.9) rotate(-6deg);
+  }
+  65% {
+    transform: scale(1.08) rotate(5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* Utility classes */
+.anim-view-enter {
+  animation: viewFadeIn var(--duration-base) var(--ease-out) both;
+}
+
+.anim-hero-enter {
+  animation: heroPopIn 420ms var(--ease-out) both;
+}
+
+.anim-polaroid-enter {
+  animation:
+    polaroidPopIn 520ms var(--ease-bounce) var(--stagger, 80ms) both,
+    polaroidFloat var(--float-dur, 4.2s) ease-in-out calc(var(--stagger, 80ms) + 520ms) infinite;
+}
+
+.anim-gentle-bounce {
+  animation:
+    heroPopIn 420ms var(--ease-bounce) 180ms both,
+    gentleBounce 2.2s ease-in-out 600ms infinite;
+}
+
+.anim-happy-pop-bounce {
+  animation:
+    happyPopBounce 640ms var(--ease-bounce) 180ms both,
+    happyIdleBounce 2s ease-in-out 860ms infinite;
+}
+
+.anim-shake {
+  animation: popupShake 380ms ease-in-out both;
+}
+
+.anim-burst-pop {
+  animation: burstPop 360ms var(--ease-bounce) both;
+}
+
+.anim-pulse {
+  animation: gentlePulse 2.4s ease-in-out infinite;
+}
+
+.anim-float-slow {
+  animation: gentleBounce 3.6s ease-in-out infinite;
+}
+
+.anim-dodge-pop {
+  animation: dodgePop 320ms var(--ease-bounce) both;
+}
